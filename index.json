@@ -16,7 +16,7 @@
       "sha256": "dcf57dbafc2b5fdd55d5a8a8c57f32950a8ff51f8cfb7ba3347da33a4c2d389e"
     },
     {
-      "name": "幼儿园大班安全 50 题",
+      "name": "GH-Ryan 幼儿园大班安全 50 题",
       "subject": "安全",
       "level": "大班",
       "count": 50,
@@ -26,10 +26,10 @@
       "file": "kg-senior-safety.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-senior-safety.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-senior-safety.json",
-      "sha256": "31334554e2feab50059b47826c74918ed9d3bb97522548a15641740d37762eaa"
+      "sha256": "dc85b771649ff2aa444d70e4394ada59b140b1f1e2dd2cd81fcea14b4153b2d1"
     },
     {
-      "name": "幼儿园大班生活 50 题",
+      "name": "GH-Ryan 幼儿园大班生活 50 题",
       "subject": "生活",
       "level": "大班",
       "count": 50,
@@ -39,10 +39,10 @@
       "file": "kg-senior-life.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-senior-life.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-senior-life.json",
-      "sha256": "df95f7f789a67b9dec91dc8654e96023e4c5d7d969997a65655d9d3fc0a4c8fe"
+      "sha256": "16b4fb37d0b07b65e8dc4c08e6666fceba24665dfa032cbda7723902d1b3f575"
     },
     {
-      "name": "幼儿园大班识字 50 题",
+      "name": "GH-Ryan 幼儿园大班识字 50 题",
       "subject": "语文",
       "level": "大班",
       "count": 50,
@@ -52,10 +52,10 @@
       "file": "kg-senior-literacy.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-senior-literacy.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-senior-literacy.json",
-      "sha256": "9a6796b2fffd49b03855ab833390e5e80a5f3e84af251aacbefcc8ef2059e601"
+      "sha256": "bc87d734f079f4f19cdc025836debeb9d5df886dfe34caadec0c393121ecc5c1"
     },
     {
-      "name": "幼儿园大班数学 50 题",
+      "name": "GH-Ryan 幼儿园大班数学 50 题",
       "subject": "数学",
       "level": "大班",
       "count": 50,
@@ -65,10 +65,10 @@
       "file": "kg-senior-math.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-senior-math.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-senior-math.json",
-      "sha256": "c665d37f993527e25e091843b1e7f0fed22fabd3a83961c837a93399b44bbb40"
+      "sha256": "7a9f5ddb619fa37d34e8f91d57802f4994bd57c0e77c8ea2cb2614aa001a95a4"
     },
     {
-      "name": "幼儿园小班安全 50 题",
+      "name": "GH-Ryan 幼儿园小班安全 50 题",
       "subject": "安全",
       "level": "小班",
       "count": 50,
@@ -78,10 +78,10 @@
       "file": "kg-junior-safety.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-junior-safety.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-junior-safety.json",
-      "sha256": "572d1c60e849768863cb58e33373a2af45351e808e383913819372ca451fcc9f"
+      "sha256": "483e48e2368f6e0a249622f2d077dbe4197cb29ed0a99df502692a76397e45e9"
     },
     {
-      "name": "幼儿园小班生活 50 题",
+      "name": "GH-Ryan 幼儿园小班生活 50 题",
       "subject": "生活",
       "level": "小班",
       "count": 50,
@@ -91,10 +91,10 @@
       "file": "kg-junior-life.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-junior-life.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-junior-life.json",
-      "sha256": "36548947089a5f4319417c8b542082936cf326772421b52869cec076e8fad2cc"
+      "sha256": "25137a70dd25dfdb8d9700e1627165ac9a0656a541bf580e7fbc07cfcd5de74d"
     },
     {
-      "name": "幼儿园小班识字 50 题",
+      "name": "GH-Ryan 幼儿园小班识字 50 题",
       "subject": "语文",
       "level": "小班",
       "count": 50,
@@ -104,10 +104,10 @@
       "file": "kg-junior-literacy.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-junior-literacy.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-junior-literacy.json",
-      "sha256": "7a9720a0c9a44413f4d28bf55a2130ad8be8b55193923cb709fef09272774818"
+      "sha256": "c1fe10317d81c7f6c06c95a594ab9e7198dc3daeb83d367ecc21e65c887126a5"
     },
     {
-      "name": "幼儿园小班数学 50 题",
+      "name": "GH-Ryan 幼儿园小班数学 50 题",
       "subject": "数学",
       "level": "小班",
       "count": 50,
@@ -117,10 +117,10 @@
       "file": "kg-junior-math.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-junior-math.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-junior-math.json",
-      "sha256": "17857478bad882ae3f98069a429a11c623b0f847aa4801398c7ae81f7aaf6144"
+      "sha256": "06f8520164878ce1834e55e05195d99b1faff11aad55dc7fb3b82969092aa5f1"
     },
     {
-      "name": "幼儿园中班安全 50 题",
+      "name": "GH-Ryan 幼儿园中班安全 50 题",
       "subject": "安全",
       "level": "中班",
       "count": 50,
@@ -130,10 +130,10 @@
       "file": "kg-middle-safety.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-middle-safety.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-middle-safety.json",
-      "sha256": "6ab921d5b06b0af689017c078ea92ecc85988bda4b046f7824f5e63f5fe796eb"
+      "sha256": "5f0385ac35e55be49bcdaaed903130ae732e99a9b03ed831d1998d1c22b81364"
     },
     {
-      "name": "幼儿园中班生活 50 题",
+      "name": "GH-Ryan 幼儿园中班生活 50 题",
       "subject": "生活",
       "level": "中班",
       "count": 50,
@@ -143,10 +143,10 @@
       "file": "kg-middle-life.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-middle-life.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-middle-life.json",
-      "sha256": "561eaac3a8177e748c5e1aa849b7dbdbf757815fd0492aa38c2ce6cbeaaf36da"
+      "sha256": "93a722fa2dbe1681d4f927c8dd713bdcbb628c299dc36dd6695064a78db132ff"
     },
     {
-      "name": "幼儿园中班识字 50 题",
+      "name": "GH-Ryan 幼儿园中班识字 50 题",
       "subject": "语文",
       "level": "中班",
       "count": 50,
@@ -156,10 +156,10 @@
       "file": "kg-middle-literacy.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-middle-literacy.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-middle-literacy.json",
-      "sha256": "90261dba53ecca87aeb21585a1be7be4a37ca884a33b8de710c2f6fe0c9aa5da"
+      "sha256": "28bebfae53bf8c7fdcc932cfe11a0f4cf944622c1318fea264aa8107a0dcd765"
     },
     {
-      "name": "幼儿园中班数学 50 题",
+      "name": "GH-Ryan 幼儿园中班数学 50 题",
       "subject": "数学",
       "level": "中班",
       "count": 50,
@@ -169,7 +169,7 @@
       "file": "kg-middle-math.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-middle-math.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-middle-math.json",
-      "sha256": "caf3ff3fcae1e4b879b987bcd6ac489737e9978f5a4c2a0396ecc257a20b911c"
+      "sha256": "2202801ae74d78eb5badbe8d15013f01624f6f25bb4d075d8442d81f53b7ba33"
     }
   ]
 }
