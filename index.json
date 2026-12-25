@@ -16,6 +16,19 @@
       "sha256": "dcf57dbafc2b5fdd55d5a8a8c57f32950a8ff51f8cfb7ba3347da33a4c2d389e"
     },
     {
+      "name": "幼儿园小班识字 50 题",
+      "subject": "语文",
+      "level": "小班",
+      "count": 50,
+      "author": "待确认",
+      "license": "CC BY 4.0",
+      "description": "依据《3-6岁儿童学习与发展指南》语言领域小班段：图画与文字对应、生活标识符号、常见象形字、儿歌中的字与简单反义字，重在前阅读启蒙，不考拼音和写字。",
+      "file": "kg-junior-literacy.json",
+      "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-junior-literacy.json",
+      "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-junior-literacy.json",
+      "sha256": "9717d2c3ed907ec8346f07f4b90d9bb8a6312cf174c25dc4e8e4bb23d37be10b"
+    },
+    {
       "name": "幼儿园小班数学 50 题",
       "subject": "数学",
       "level": "小班",
