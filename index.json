@@ -68,6 +68,19 @@
       "sha256": "fc90cd4af994e09817d3b8a7b06a32981d91901b049915a17b0723e7cd05e64a"
     },
     {
+      "name": "幼儿园中班识字 50 题",
+      "subject": "语文",
+      "level": "中班",
+      "count": 50,
+      "author": "待确认",
+      "license": "CC BY 4.0",
+      "description": "依据《3-6岁儿童学习与发展指南》语言领域中班段：生活标识与文字意义、常见偏旁归类、图画符号记录、生活字词量词反义词与阅读兴趣，以 2 星为主。",
+      "file": "kg-middle-literacy.json",
+      "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-middle-literacy.json",
+      "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-middle-literacy.json",
+      "sha256": "c57e3830d68b0dc3f66d542fb0081d2305aef87f508d1ca47795a1541a083dc2"
+    },
+    {
       "name": "幼儿园中班数学 50 题",
       "subject": "数学",
       "level": "中班",
