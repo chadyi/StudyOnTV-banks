@@ -16,6 +16,19 @@
       "sha256": "dcf57dbafc2b5fdd55d5a8a8c57f32950a8ff51f8cfb7ba3347da33a4c2d389e"
     },
     {
+      "name": "幼儿园大班数学 50 题",
+      "subject": "数学",
+      "level": "大班",
+      "count": 50,
+      "author": "待确认",
+      "license": "CC BY 4.0",
+      "description": "依据《3-6岁儿童学习与发展指南》大班段科学领域数学认知：10 以内加减运算与生活应用、量的相对性、规律推理、记录统计、几何拼搭与左右方位、生活中的数，并保留少量 1–20 数感拓展。",
+      "file": "kg-senior-math.json",
+      "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-senior-math.json",
+      "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-senior-math.json",
+      "sha256": "ea30972dc65493a91fb37fd38ca9709a28c39ecda9891276f75081796c4afbbd"
+    },
+    {
       "name": "幼儿园小班安全 50 题",
       "subject": "安全",
       "level": "小班",
