@@ -16,6 +16,19 @@
       "sha256": "dcf57dbafc2b5fdd55d5a8a8c57f32950a8ff51f8cfb7ba3347da33a4c2d389e"
     },
     {
+      "name": "幼儿园小班安全 50 题",
+      "subject": "安全",
+      "level": "小班",
+      "count": 50,
+      "author": "待确认",
+      "license": "CC BY 4.0",
+      "description": "依据《3-6岁儿童学习与发展指南》小班段安全与自我保护：不吃陌生人给的东西、不跟陌生人走，远离居家危险，走失会求助，初步认识身体界限，以 1–2 星为主。",
+      "file": "kg-junior-safety.json",
+      "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-junior-safety.json",
+      "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-junior-safety.json",
+      "sha256": "da0d55e3cd7e0c92b1a3a2d25fc924b037d7dd5adeb444984c95c942c9ec37ac"
+    },
+    {
       "name": "幼儿园小班生活 50 题",
       "subject": "生活",
       "level": "小班",
