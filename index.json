@@ -16,6 +16,19 @@
       "sha256": "dcf57dbafc2b5fdd55d5a8a8c57f32950a8ff51f8cfb7ba3347da33a4c2d389e"
     },
     {
+      "name": "幼儿园大班识字 50 题",
+      "subject": "语文",
+      "level": "大班",
+      "count": 50,
+      "author": "待确认",
+      "license": "CC BY 4.0",
+      "description": "依据《3-6岁儿童学习与发展指南》语言领域大班段与入学准备：生活情境中的文字符号、形旁表义、合体字结构、组词搭配与阅读，少量形近字和同音字辨析；不考拼音、写字和识字量。",
+      "file": "kg-senior-literacy.json",
+      "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-senior-literacy.json",
+      "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-senior-literacy.json",
+      "sha256": "42a967fc9d64f63d2b109540bd027fdd4bcc09d0212a4744dd9cd2d0dea9c711"
+    },
+    {
       "name": "幼儿园大班数学 50 题",
       "subject": "数学",
       "level": "大班",
