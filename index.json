@@ -68,6 +68,19 @@
       "sha256": "fc90cd4af994e09817d3b8a7b06a32981d91901b049915a17b0723e7cd05e64a"
     },
     {
+      "name": "幼儿园中班生活 50 题",
+      "subject": "生活",
+      "level": "中班",
+      "count": 50,
+      "author": "待确认",
+      "license": "CC BY 4.0",
+      "description": "依据《3-6岁儿童学习与发展指南》中班段健康、科学与语言领域：按时作息、刷牙洗手方法基本正确、保护眼睛，不挑食不暴饮暴食，自己穿脱整理，感知动植物生长、季节与简单科学现象。",
+      "file": "kg-middle-life.json",
+      "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-middle-life.json",
+      "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-middle-life.json",
+      "sha256": "4f5d7cc1a6a30da6e65518afd34a5064095d1b9e042bdd050d9d880c85634b9a"
+    },
+    {
       "name": "幼儿园中班识字 50 题",
       "subject": "语文",
       "level": "中班",
