@@ -20,156 +20,156 @@
       "subject": "安全",
       "level": "大班",
       "count": 50,
-      "author": "待确认",
+      "author": "y_r0925",
       "license": "CC BY 4.0",
       "description": "依据《3-6岁儿童学习与发展指南》大班段安全与入学准备：不给陌生人开门、走失会求助、记住 110/119/120、燃气与用电安全、火灾地震逃生、交通盲区与身体界限保护。",
       "file": "kg-senior-safety.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-senior-safety.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-senior-safety.json",
-      "sha256": "6670aa81594885a87009c865e863b4d234418a49f961cc5754620024dee6d1d0"
+      "sha256": "54d668332e65dc2c8afec0ad63579dac6c8a36f9c80d8977aafc47624cd6fa54"
     },
     {
       "name": "幼儿园大班生活 50 题",
       "subject": "生活",
       "level": "大班",
       "count": 50,
-      "author": "待确认",
+      "author": "y_r0925",
       "license": "CC BY 4.0",
       "description": "依据《3-6岁儿童学习与发展指南》大班段与入学准备：主动刷牙洗手护眼、细嚼慢咽与自理家务、动植物适应和影子沉浮等科学现象、公共规则与诚实任务意识、传统节日与时间安排。",
       "file": "kg-senior-life.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-senior-life.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-senior-life.json",
-      "sha256": "bdb32b2e2fafeaf9e52392e197067941f05aad8d721ac1bb3aebc7319da87571"
+      "sha256": "01e2bd400f08c327b19d462df72bdf52c20b659a799d3da45bf77b657b1e1992"
     },
     {
       "name": "幼儿园大班识字 50 题",
       "subject": "语文",
       "level": "大班",
       "count": 50,
-      "author": "待确认",
+      "author": "y_r0925",
       "license": "CC BY 4.0",
       "description": "依据《3-6岁儿童学习与发展指南》语言领域大班段与入学准备：生活情境中的文字符号、形旁表义、合体字结构、组词搭配与阅读，少量形近字和同音字辨析；不考拼音、写字和识字量。",
       "file": "kg-senior-literacy.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-senior-literacy.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-senior-literacy.json",
-      "sha256": "42a967fc9d64f63d2b109540bd027fdd4bcc09d0212a4744dd9cd2d0dea9c711"
+      "sha256": "fbb2f52fc424e1544669b0a95556a4f6db41efad0cfc97f9b49ec4b954508031"
     },
     {
       "name": "幼儿园大班数学 50 题",
       "subject": "数学",
       "level": "大班",
       "count": 50,
-      "author": "待确认",
+      "author": "y_r0925",
       "license": "CC BY 4.0",
       "description": "依据《3-6岁儿童学习与发展指南》大班段科学领域数学认知：10 以内加减运算与生活应用、量的相对性、规律推理、记录统计、几何拼搭与左右方位、生活中的数，并保留少量 1–20 数感拓展。",
       "file": "kg-senior-math.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-senior-math.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-senior-math.json",
-      "sha256": "ea30972dc65493a91fb37fd38ca9709a28c39ecda9891276f75081796c4afbbd"
+      "sha256": "58007babffe593bf48318c29d3148c9d97f00e891ffd33d90ad6a013c9ce58cf"
     },
     {
       "name": "幼儿园小班安全 50 题",
       "subject": "安全",
       "level": "小班",
       "count": 50,
-      "author": "待确认",
+      "author": "y_r0925",
       "license": "CC BY 4.0",
       "description": "依据《3-6岁儿童学习与发展指南》小班段安全与自我保护：不吃陌生人给的东西、不跟陌生人走，远离居家危险，走失会求助，初步认识身体界限，以 1–2 星为主。",
       "file": "kg-junior-safety.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-junior-safety.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-junior-safety.json",
-      "sha256": "da0d55e3cd7e0c92b1a3a2d25fc924b037d7dd5adeb444984c95c942c9ec37ac"
+      "sha256": "dbb458bb0702972e6038d53ad028509fbc7bf8d0db6ec2edacef7ec09df0a418"
     },
     {
       "name": "幼儿园小班生活 50 题",
       "subject": "生活",
       "level": "小班",
       "count": 50,
-      "author": "待确认",
+      "author": "y_r0925",
       "license": "CC BY 4.0",
       "description": "依据《3-6岁儿童学习与发展指南》小班段健康与科学领域：在提醒下养成作息、卫生与自理习惯，不挑食、爱喝白开水，认识常见动植物与天气，以 1–2 星为主。",
       "file": "kg-junior-life.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-junior-life.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-junior-life.json",
-      "sha256": "aced587e3f18ed895eba18125280d7c6e4de3e51e72d9b314bf9f8bd392615d2"
+      "sha256": "df07d77c87d3021c27b59420cc957be90cd72a0dfa231e0bfef330536d09b4db"
     },
     {
       "name": "幼儿园小班识字 50 题",
       "subject": "语文",
       "level": "小班",
       "count": 50,
-      "author": "待确认",
+      "author": "y_r0925",
       "license": "CC BY 4.0",
       "description": "依据《3-6岁儿童学习与发展指南》语言领域小班段：图画与文字对应、生活标识符号、常见象形字、儿歌中的字与简单反义字，重在前阅读启蒙，不考拼音和写字。",
       "file": "kg-junior-literacy.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-junior-literacy.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-junior-literacy.json",
-      "sha256": "9717d2c3ed907ec8346f07f4b90d9bb8a6312cf174c25dc4e8e4bb23d37be10b"
+      "sha256": "a7a1c3a1dcd2088cc151734fa443f2c73969272feb7100ba93d7c04ca6d305fe"
     },
     {
       "name": "幼儿园小班数学 50 题",
       "subject": "数学",
       "level": "小班",
       "count": 50,
-      "author": "待确认",
+      "author": "y_r0925",
       "license": "CC BY 4.0",
       "description": "依据《3-6岁儿童学习与发展指南》小班段：5 以内点数与按数取物、一一对应比多少、大小长短高矮、常见图形与方位，以 1–2 星为主。",
       "file": "kg-junior-math.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-junior-math.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-junior-math.json",
-      "sha256": "fc90cd4af994e09817d3b8a7b06a32981d91901b049915a17b0723e7cd05e64a"
+      "sha256": "adf55df6159a614b46ed7078e2448c9fd4b848e2497a0195b51271b0ade711d1"
     },
     {
       "name": "幼儿园中班安全 50 题",
       "subject": "安全",
       "level": "中班",
       "count": 50,
-      "author": "待确认",
+      "author": "y_r0925",
       "license": "CC BY 4.0",
       "description": "依据《3-6岁儿童学习与发展指南》中班段安全与自我保护：认识常见安全标志、遵守交通规则、远离火电与水域危险、注意食品和药品安全，不远离成人视线并知道简单求助方式。",
       "file": "kg-middle-safety.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-middle-safety.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-middle-safety.json",
-      "sha256": "0bad829d12e7b974bb4ccfda9e1f4a95f257d9ff0d3edb37c9e48a9b3388d337"
+      "sha256": "802ff2d85d35e12642bf1e09316deed4147490e5f414caa0b4d0cc3498f3a391"
     },
     {
       "name": "幼儿园中班生活 50 题",
       "subject": "生活",
       "level": "中班",
       "count": 50,
-      "author": "待确认",
+      "author": "y_r0925",
       "license": "CC BY 4.0",
       "description": "依据《3-6岁儿童学习与发展指南》中班段健康、科学与语言领域：按时作息、刷牙洗手方法基本正确、保护眼睛，不挑食不暴饮暴食，自己穿脱整理，感知动植物生长、季节与简单科学现象。",
       "file": "kg-middle-life.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-middle-life.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-middle-life.json",
-      "sha256": "4f5d7cc1a6a30da6e65518afd34a5064095d1b9e042bdd050d9d880c85634b9a"
+      "sha256": "29ebcae7cff4cd71b6e3845ab48c7bc71326b0a3573adc965c89c6365d7c6938"
     },
     {
       "name": "幼儿园中班识字 50 题",
       "subject": "语文",
       "level": "中班",
       "count": 50,
-      "author": "待确认",
+      "author": "y_r0925",
       "license": "CC BY 4.0",
       "description": "依据《3-6岁儿童学习与发展指南》语言领域中班段：生活标识与文字意义、常见偏旁归类、图画符号记录、生活字词量词反义词与阅读兴趣，以 2 星为主。",
       "file": "kg-middle-literacy.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-middle-literacy.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-middle-literacy.json",
-      "sha256": "c57e3830d68b0dc3f66d542fb0081d2305aef87f508d1ca47795a1541a083dc2"
+      "sha256": "8870e1556f2d8548670ce363c23be53f133ea68831a080e6385c663bb9e93b69"
     },
     {
       "name": "幼儿园中班数学 50 题",
       "subject": "数学",
       "level": "中班",
       "count": 50,
-      "author": "待确认",
+      "author": "y_r0925",
       "license": "CC BY 4.0",
       "description": "依据《3-6岁儿童学习与发展指南》中班段科学领域数学认知：10 以内数数比多少、序数与位置、数的分解组成、粗细厚薄轻重、实物情境理解加减意义、图形分类与方位，以 2 星为主。",
       "file": "kg-middle-math.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-middle-math.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-middle-math.json",
-      "sha256": "d4fdb3d9ae5af1a270bf0403ecd670506d2a5e7d14786cb407d8a3d975f51d56"
+      "sha256": "eb8a7453301c6362e9ac370b559b3bb2a5581da19f34bbac6d4fe5cd8ae9855d"
     }
   ]
 }
