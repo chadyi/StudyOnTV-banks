@@ -1,0 +1,732 @@
+{
+  "name": "幼儿园小班数学 50 题",
+  "version": 2,
+  "subject": "数学",
+  "level": "小班",
+  "author": "GH-Ryan",
+  "license": "CC BY 4.0",
+  "description": "依据《3-6岁儿童学习与发展指南》小班段：5 以内点数与按数取物、一一对应比多少、大小长短高矮、常见图形与方位，以 1–2 星为主。",
+  "items": [
+    {
+      "type": "single",
+      "q": "按顺序数：1、2、3、4，下一个数是几？",
+      "a": [
+        "5",
+        "3",
+        "6"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "1、2、3、4、5，按顺序接着数。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "从 2 开始数：2、3、4，下一个数是几？",
+      "a": [
+        "5",
+        "3",
+        "6"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "2、3、4，接着数到 5。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "小猫有 2 条小鱼，又得到 1 条，现在一共有几条？",
+      "a": [
+        "2 条",
+        "4 条",
+        "3 条"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "2 条再添 1 条，数一数是 3 条。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "树上有 4 只小鸟，飞走了 1 只，还剩几只？",
+      "a": [
+        "3 只",
+        "5 只",
+        "4 只"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "4 只少 1 只，还剩 3 只。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "盘子里有 5 颗草莓，数一数一共有几颗？",
+      "a": [
+        "6 颗",
+        "4 颗",
+        "5 颗"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "数一数：1、2、3、4、5，一共 5 颗。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "一只手有几根手指？",
+      "a": [
+        "6 根",
+        "4 根",
+        "5 根"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "一只手有 5 根手指。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "倒着数：5、4、3，下一个数是几？",
+      "a": [
+        "2",
+        "1",
+        "6"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "倒着数：5、4、3、2。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "3 个小朋友在玩球，又来了 2 个，现在一共有几个小朋友？",
+      "a": [
+        "3 个",
+        "4 个",
+        "5 个"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "3 个再数 2 个：4、5，一共 5 个。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "boolean",
+      "q": "数到 5 时，最后一个数是 5。",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "1、2、3、4、5，最后是 5。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "boolean",
+      "q": "3 个苹果和数字 3 可以表示同样的数量。",
+      "k": 0,
+      "difficulty": 2,
+      "tip": "3 个苹果的数量就是 3。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "boolean",
+      "q": "1、2、3、4 后面接着的数是 6。",
+      "k": 1,
+      "difficulty": 1,
+      "tip": "4 后面接着的数是 5。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "盘子里有 2 个苹果和 1 个梨，一共有几个水果？",
+      "a": [
+        "4 个",
+        "2 个",
+        "3 个"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "2 个再添 1 个，一共 3 个。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "每个小朋友坐一把椅子，椅子正好坐满。椅子和小朋友谁多？",
+      "a": [
+        "椅子多",
+        "小朋友多",
+        "一样多"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "一一对应，没有多余，就是一样多。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "盘子里有 4 个苹果、4 个梨，苹果和梨哪个多？",
+      "a": [
+        "一样多",
+        "苹果多",
+        "梨多"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "数一数都是 4 个，一样多。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "桌上有 3 只碗、2 把勺子，每只碗配一把勺子，哪种多？",
+      "a": [
+        "勺子多",
+        "一样多",
+        "碗多"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "勺子配完后，还多出一只碗。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "有 5 朵红花、4 朵黄花，哪种花多？",
+      "a": [
+        "红花多",
+        "一样多",
+        "黄花多"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "一一配对后，红花多出 1 朵。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "小红有 2 支铅笔，小蓝有 3 支铅笔，谁的铅笔多？",
+      "a": [
+        "小蓝多",
+        "小红多",
+        "一样多"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "3 支比 2 支多，小蓝的铅笔多。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "boolean",
+      "q": "每个杯子配一根吸管，吸管正好用完，杯子和吸管一样多。",
+      "k": 0,
+      "difficulty": 2,
+      "tip": "一一对应，正好用完就是一样多。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "boolean",
+      "q": "5 个小朋友排队，可以用数字 5 表示人数。",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "5 个小朋友可以用数词 5 表示。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "boolean",
+      "q": "小明有 4 本书，用数字 7 来表示才对。",
+      "k": 1,
+      "difficulty": 1,
+      "tip": "4 本书应该用数字 4 表示。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "大象和蚂蚁比，谁大？",
+      "a": [
+        "蚂蚁",
+        "一样大",
+        "大象"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "大象比蚂蚁大得多。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "长颈鹿和小猫比，谁高？",
+      "a": [
+        "一样高",
+        "小猫",
+        "长颈鹿"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "长颈鹿脖子长，个子很高。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "西瓜和葡萄比，哪个大？",
+      "a": [
+        "一样大",
+        "葡萄",
+        "西瓜"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "西瓜比葡萄大。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "公交车和小轿车比，哪个长？",
+      "a": [
+        "小轿车",
+        "公交车",
+        "一样长"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "公交车车身比小轿车长。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "5 个苹果和 3 个梨比，哪个多？",
+      "a": [
+        "梨",
+        "苹果",
+        "一样多"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "5 个比 3 个多。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "小宝宝和爸爸比，谁的手大？",
+      "a": [
+        "爸爸",
+        "一样大",
+        "小宝宝"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "大人的手比小宝宝的手大。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "两根绳子，红绳和蓝绳一头对齐后，红绳多出一截，哪根长？",
+      "a": [
+        "蓝绳长",
+        "红绳长",
+        "一样长"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "一头对齐，红绳多出一截，所以红绳长。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "boolean",
+      "q": "大象的鼻子比蚂蚁的身体还小。",
+      "k": 1,
+      "difficulty": 2,
+      "tip": "大象的鼻子比蚂蚁大得多。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "boolean",
+      "q": "爸爸比宝宝高，宝宝比爸爸矮。",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "高和矮是相对的说法。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "boolean",
+      "q": "比两根铅笔的长短，要把一头对齐再比。",
+      "k": 0,
+      "difficulty": 2,
+      "tip": "一头对齐，再看另一头谁伸得远。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "下面哪种图形没有角，圆圆的？",
+      "a": [
+        "圆形",
+        "正方形",
+        "三角形"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "圆形没有角，边是弯的。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "三角形有几条边？",
+      "a": [
+        "4 条",
+        "3 条",
+        "2 条"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "三角形有 3 条边、3 个角。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "正方形有几条边？",
+      "a": [
+        "4 条",
+        "5 条",
+        "3 条"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "正方形有 4 条一样长的边。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "太阳看起来像下面哪种图形？",
+      "a": [
+        "正方形",
+        "圆形",
+        "三角形"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "太阳圆圆的，像圆形。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "小红旗的旗面有三条边、三个角，它是什么形状？",
+      "a": [
+        "正方形",
+        "三角形",
+        "圆形"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "有三条边、三个角的是三角形。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "boolean",
+      "q": "正方形有四条一样长的边。",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "正方形的四条边一样长。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "boolean",
+      "q": "圆形和三角形一样，都有三个角。",
+      "k": 1,
+      "difficulty": 2,
+      "tip": "圆形没有角；三角形有 3 个角。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "boolean",
+      "q": "一个图形有三条边、三个角，它是正方形。",
+      "k": 1,
+      "difficulty": 2,
+      "tip": "三条边、三个角的是三角形。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "小猫在桌子下面，桌子在小猫的哪里？",
+      "a": [
+        "下面",
+        "上面"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "小猫在桌下，桌子在小猫上面。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "排队时小明站在小红前面，小红在小明的哪里？",
+      "a": [
+        "前面",
+        "后面"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "前后是相对的：小明在前，小红在后。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "玩具放进盒子里，玩具在盒子的哪里？",
+      "a": [
+        "里面",
+        "外面"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "放进盒子，就是在里面。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "小鸟站在大树最高的树顶上唱歌，小鸟在树的哪里？",
+      "a": [
+        "上面",
+        "下面"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "站在树顶上，就是在树的上面。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "boolean",
+      "q": "书包放在椅子上面，椅子就在书包下面。",
+      "k": 0,
+      "difficulty": 2,
+      "tip": "上下是相对的。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "boolean",
+      "q": "把玩具放进箱子里，玩具就在箱子的外面。",
+      "k": 1,
+      "difficulty": 1,
+      "tip": "放进箱子，玩具就在箱子里面。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "今天是星期一，明天是星期几？",
+      "a": [
+        "星期三",
+        "星期二",
+        "星期日"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "星期一后面是星期二。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "电梯按钮上的数字 3 表示什么？",
+      "a": [
+        "第 5 层",
+        "第 3 层",
+        "第 2 层"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "电梯里的数字表示楼层。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "下面哪样东西上有很多数字按键，可以用来打电话？",
+      "a": [
+        "电话机",
+        "图画书",
+        "小皮球"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "电话机上有数字按键，可以用来拨打电话。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "日历上的数字可以告诉我们什么？",
+      "a": [
+        "今天的天气",
+        "今天的日期",
+        "今天的午饭"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "日历上的数字表示日期。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "single",
+      "q": "积木按“红、蓝、红、蓝”排列，接下来该放什么颜色？",
+      "a": [
+        "绿色",
+        "红色",
+        "蓝色"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "按红、蓝重复排列，下一个是红色。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    },
+    {
+      "type": "boolean",
+      "q": "按“圆形、正方形、圆形、正方形”排列，接下来是正方形。",
+      "k": 1,
+      "difficulty": 3,
+      "tip": "按圆形、正方形重复排列，下一个是圆形。",
+      "subject": "数学",
+      "level": "小班",
+      "bank": "幼儿园小班数学",
+      "language": "zh-CN"
+    }
+  ]
+}
