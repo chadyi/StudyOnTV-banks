@@ -68,6 +68,19 @@
       "sha256": "fc90cd4af994e09817d3b8a7b06a32981d91901b049915a17b0723e7cd05e64a"
     },
     {
+      "name": "幼儿园中班安全 50 题",
+      "subject": "安全",
+      "level": "中班",
+      "count": 50,
+      "author": "待确认",
+      "license": "CC BY 4.0",
+      "description": "依据《3-6岁儿童学习与发展指南》中班段安全与自我保护：认识常见安全标志、遵守交通规则、远离火电与水域危险、注意食品和药品安全，不远离成人视线并知道简单求助方式。",
+      "file": "kg-middle-safety.json",
+      "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-middle-safety.json",
+      "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-middle-safety.json",
+      "sha256": "0bad829d12e7b974bb4ccfda9e1f4a95f257d9ff0d3edb37c9e48a9b3388d337"
+    },
+    {
       "name": "幼儿园中班生活 50 题",
       "subject": "生活",
       "level": "中班",
