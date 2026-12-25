@@ -14,6 +14,19 @@
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/open-play.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/open-play.json",
       "sha256": "dcf57dbafc2b5fdd55d5a8a8c57f32950a8ff51f8cfb7ba3347da33a4c2d389e"
+    },
+    {
+      "name": "幼儿园小班数学 50 题",
+      "subject": "数学",
+      "level": "小班",
+      "count": 50,
+      "author": "待确认",
+      "license": "CC BY 4.0",
+      "description": "依据《3-6岁儿童学习与发展指南》小班段：5 以内点数与按数取物、一一对应比多少、大小长短高矮、常见图形与方位，以 1–2 星为主。",
+      "file": "kg-junior-math.json",
+      "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-junior-math.json",
+      "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-junior-math.json",
+      "sha256": "fc90cd4af994e09817d3b8a7b06a32981d91901b049915a17b0723e7cd05e64a"
     }
   ]
 }
