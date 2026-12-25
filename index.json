@@ -16,6 +16,19 @@
       "sha256": "dcf57dbafc2b5fdd55d5a8a8c57f32950a8ff51f8cfb7ba3347da33a4c2d389e"
     },
     {
+      "name": "幼儿园大班安全 50 题",
+      "subject": "安全",
+      "level": "大班",
+      "count": 50,
+      "author": "待确认",
+      "license": "CC BY 4.0",
+      "description": "依据《3-6岁儿童学习与发展指南》大班段安全与入学准备：不给陌生人开门、走失会求助、记住 110/119/120、燃气与用电安全、火灾地震逃生、交通盲区与身体界限保护。",
+      "file": "kg-senior-safety.json",
+      "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-senior-safety.json",
+      "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-senior-safety.json",
+      "sha256": "6670aa81594885a87009c865e863b4d234418a49f961cc5754620024dee6d1d0"
+    },
+    {
       "name": "幼儿园大班生活 50 题",
       "subject": "生活",
       "level": "大班",
