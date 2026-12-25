@@ -26,7 +26,7 @@
       "file": "kg-senior-safety.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-senior-safety.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-senior-safety.json",
-      "sha256": "54d668332e65dc2c8afec0ad63579dac6c8a36f9c80d8977aafc47624cd6fa54"
+      "sha256": "2f42dc9b3cabd515c246cb340be77896f14bed508ee1bd5edd2336733f2c3188"
     },
     {
       "name": "幼儿园大班生活 50 题",
@@ -39,7 +39,7 @@
       "file": "kg-senior-life.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-senior-life.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-senior-life.json",
-      "sha256": "01e2bd400f08c327b19d462df72bdf52c20b659a799d3da45bf77b657b1e1992"
+      "sha256": "e1a606015bae0949325e9b88144ff2ee4bae5255ea9b20b86560ca51b8646c28"
     },
     {
       "name": "幼儿园大班识字 50 题",
@@ -48,11 +48,11 @@
       "count": 50,
       "author": "y_r0925",
       "license": "CC BY 4.0",
-      "description": "依据《3-6岁儿童学习与发展指南》语言领域大班段与入学准备：生活情境中的文字符号、形旁表义、合体字结构、组词搭配与阅读，少量形近字和同音字辨析；不考拼音、写字和识字量。",
+      "description": "依据《指南》语言领域大班段与入学准备：生活文字符号、形旁表义、合体字结构、组词搭配与阅读，少量形近字同音字辨析；不考拼音、写字和识字量。建议 App 朗读范围设为只读题干，让孩子看字选择。",
       "file": "kg-senior-literacy.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-senior-literacy.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-senior-literacy.json",
-      "sha256": "fbb2f52fc424e1544669b0a95556a4f6db41efad0cfc97f9b49ec4b954508031"
+      "sha256": "264cb0c5014d23876fa8af5ffb4fea992ba65d627fc3cc41a43b740982949500"
     },
     {
       "name": "幼儿园大班数学 50 题",
@@ -65,7 +65,7 @@
       "file": "kg-senior-math.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-senior-math.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-senior-math.json",
-      "sha256": "58007babffe593bf48318c29d3148c9d97f00e891ffd33d90ad6a013c9ce58cf"
+      "sha256": "d549383884693e81c8ef0fb7a6b3583f51b7d273fbb090fe6511b2c0f9d588f1"
     },
     {
       "name": "幼儿园小班安全 50 题",
@@ -78,7 +78,7 @@
       "file": "kg-junior-safety.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-junior-safety.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-junior-safety.json",
-      "sha256": "dbb458bb0702972e6038d53ad028509fbc7bf8d0db6ec2edacef7ec09df0a418"
+      "sha256": "b6cd8383554b39ab44b0be692e34a9d8f9d1dfc8cf925aed99f2610961cc7427"
     },
     {
       "name": "幼儿园小班生活 50 题",
@@ -91,7 +91,7 @@
       "file": "kg-junior-life.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-junior-life.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-junior-life.json",
-      "sha256": "df07d77c87d3021c27b59420cc957be90cd72a0dfa231e0bfef330536d09b4db"
+      "sha256": "e398b313b13871593c06d3a0d5202b6c4b8e8f37ab950a5f0ca7a09ed126277a"
     },
     {
       "name": "幼儿园小班识字 50 题",
@@ -100,11 +100,11 @@
       "count": 50,
       "author": "y_r0925",
       "license": "CC BY 4.0",
-      "description": "依据《3-6岁儿童学习与发展指南》语言领域小班段：图画与文字对应、生活标识符号、常见象形字、儿歌中的字与简单反义字，重在前阅读启蒙，不考拼音和写字。",
+      "description": "依据《指南》语言领域小班段：图画与文字对应、生活标识、象形字、儿歌与反义字，重在前阅读启蒙，不考拼音和写字。建议 App 朗读范围设为只读题干，让孩子看字选择。",
       "file": "kg-junior-literacy.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-junior-literacy.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-junior-literacy.json",
-      "sha256": "a7a1c3a1dcd2088cc151734fa443f2c73969272feb7100ba93d7c04ca6d305fe"
+      "sha256": "017250757c9770c5160b3ee06a85c927bfe8c894ce94a5ba1ece41d7913b6607"
     },
     {
       "name": "幼儿园小班数学 50 题",
@@ -117,7 +117,7 @@
       "file": "kg-junior-math.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-junior-math.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-junior-math.json",
-      "sha256": "adf55df6159a614b46ed7078e2448c9fd4b848e2497a0195b51271b0ade711d1"
+      "sha256": "378ededf78f426a6fbeefcad22241331a68bcef54ba289445f1cf4900c779348"
     },
     {
       "name": "幼儿园中班安全 50 题",
@@ -130,7 +130,7 @@
       "file": "kg-middle-safety.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-middle-safety.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-middle-safety.json",
-      "sha256": "802ff2d85d35e12642bf1e09316deed4147490e5f414caa0b4d0cc3498f3a391"
+      "sha256": "597b2264e1b8a2b54afb7b1216bcbc9011222611fb6113f3c8d998c11c2a7254"
     },
     {
       "name": "幼儿园中班生活 50 题",
@@ -143,7 +143,7 @@
       "file": "kg-middle-life.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-middle-life.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-middle-life.json",
-      "sha256": "29ebcae7cff4cd71b6e3845ab48c7bc71326b0a3573adc965c89c6365d7c6938"
+      "sha256": "307a0f8416ffd027355b0f719bdef68d45846514652bfdb7d479e55ba4bffa01"
     },
     {
       "name": "幼儿园中班识字 50 题",
@@ -152,11 +152,11 @@
       "count": 50,
       "author": "y_r0925",
       "license": "CC BY 4.0",
-      "description": "依据《3-6岁儿童学习与发展指南》语言领域中班段：生活标识与文字意义、常见偏旁归类、图画符号记录、生活字词量词反义词与阅读兴趣，以 2 星为主。",
+      "description": "依据《指南》语言领域中班段：生活标识、常见偏旁归类、图画符号记录、生活字词与阅读。建议 App 朗读范围设为只读题干，让孩子看字选择。",
       "file": "kg-middle-literacy.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-middle-literacy.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-middle-literacy.json",
-      "sha256": "8870e1556f2d8548670ce363c23be53f133ea68831a080e6385c663bb9e93b69"
+      "sha256": "90cdb1be333c9962647326e259157858ad7474e302267c0097fffd6d56e736df"
     },
     {
       "name": "幼儿园中班数学 50 题",
@@ -169,7 +169,7 @@
       "file": "kg-middle-math.json",
       "url": "https://cdn.jsdelivr.net/gh/chadyi/StudyOnTV-banks@main/banks/kg-middle-math.json",
       "mirror": "https://raw.githubusercontent.com/chadyi/StudyOnTV-banks/main/banks/kg-middle-math.json",
-      "sha256": "eb8a7453301c6362e9ac370b559b3bb2a5581da19f34bbac6d4fe5cd8ae9855d"
+      "sha256": "e3a53fedca443d29bffa2c99c14e4125d4da451c8598f4bbb8e20836bffda42e"
     }
   ]
 }
